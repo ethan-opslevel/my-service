@@ -8,6 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: for f in *.sh; do bash -n "$f"; done
+      - run: sleep 60
   test:
     runs-on: ubuntu-latest
     steps:
